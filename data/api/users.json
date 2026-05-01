@@ -1,0 +1,9 @@
+{
+   "createUser": {
+     "name": "Jack",
+     "job": "QA Engineer"
+   },
+   "updateUser": {
+     "name": "Updated Name"
+   }
+ }
